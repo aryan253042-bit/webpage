@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopAura</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#f8f5f2] text-gray-800 font-sans">
+
+<!-- Navbar -->
+<header class="bg-white shadow-sm">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-[#c19a6b]">ShopAura</h1>
+
+    <nav class="space-x-8 hidden md:block font-medium">
+      <a href="#" class="hover:text-[#c19a6b] transition">Home</a>
+      <a href="#" class="hover:text-[#c19a6b] transition">Shop</a>
+      <a href="#" class="hover:text-[#c19a6b] transition">Collection</a>
+      <a href="#" class="hover:text-[#c19a6b] transition">Contact</a>
+    </nav>
+
+    <button class="border border-[#c19a6b] px-4 py-2 rounded-full hover:bg-[#c19a6b] hover:text-white transition">
+      Cart 🛍️
+    </button>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="h-[90vh] flex items-center justify-center text-center px-6">
+  <div>
+    <h2 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+      Discover <span class="text-[#c19a6b]">Elegant</span> Living
+    </h2>
+    <p class="text-gray-500 mb-8 text-lg">
+      Timeless products crafted with style & simplicity
+    </p>
+    <button class="bg-[#c19a6b] text-white px-8 py-3 rounded-full hover:scale-105 transition">
+      Shop Collection
+    </button>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="max-w-7xl mx-auto px-6 py-20">
+  <h2 class="text-4xl font-bold text-center mb-16">Best Sellers</h2>
+
+  <div class="grid md:grid-cols-3 gap-10">
+
+    <!-- Card -->
+    <div class="bg-white rounded-2xl p-5 shadow-md hover:shadow-xl transition">
+      <img src="https://via.placeholder.com/300" class="rounded-xl mb-4">
+      <h3 class="text-xl font-semibold">Luxury Handbag</h3>
+      <p class="text-gray-500">₹2999</p>
+      <button class="mt-4 w-full bg-[#c19a6b] text-white py-2 rounded-lg hover:bg-[#a67c52] transition">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="bg-white rounded-2xl p-5 shadow-md hover:shadow-xl transition">
+      <img src="https://via.placeholder.com/300" class="rounded-xl mb-4">
+      <h3 class="text-xl font-semibold">Classic Watch</h3>
+      <p class="text-gray-500">₹3999</p>
+      <button class="mt-4 w-full bg-[#c19a6b] text-white py-2 rounded-lg hover:bg-[#a67c52] transition">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="bg-white rounded-2xl p-5 shadow-md hover:shadow-xl transition">
+      <img src="https://via.placeholder.com/300" class="rounded-xl mb-4">
+      <h3 class="text-xl font-semibold">Premium Sunglasses</h3>
+      <p class="text-gray-500">₹1999</p>
+      <button class="mt-4 w-full bg-[#c19a6b] text-white py-2 rounded-lg hover:bg-[#a67c52] transition">
+        Add to Cart
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Features -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10 text-center">
+
+    <div>
+      <h3 class="text-xl font-bold mb-2">🚚 Free Shipping</h3>
+      <p class="text-gray-500">On premium orders</p>
+    </div>
+
+    <div>
+      <h3 class="text-xl font-bold mb-2">💳 Secure Payments</h3>
+      <p class="text-gray-500">Trusted checkout system</p>
+    </div>
+
+    <div>
+      <h3 class="text-xl font-bold mb-2">⭐ Top Quality</h3>
+      <p class="text-gray-500">Only best curated items</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="text-center py-20 px-6">
+  <h2 class="text-3xl font-bold mb-4">Join Our Community</h2>
+  <p class="text-gray-500 mb-6">Get exclusive deals & updates</p>
+
+  <div class="flex justify-center">
+    <input type="email" placeholder="Enter your email"
+      class="px-4 py-3 rounded-l-lg border border-gray-300 w-64 focus:outline-none">
+    <button class="bg-[#c19a6b] text-white px-6 py-3 rounded-r-lg hover:bg-[#a67c52] transition">
+      Subscribe
+    </button>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-white py-10 border-t">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+
+    <div>
+      <h3 class="text-lg font-bold text-[#c19a6b]">ShopAura</h3>
+      <p class="text-gray-500 mt-2">Luxury simplified</p>
+    </div>
+
+    <div>
+      <h3 class="font-bold">Quick Links</h3>
+      <ul class="text-gray-500 space-y-1">
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-bold">Follow Us</h3>
+      <p class="text-gray-500">Instagram • Pinterest • Twitter</p>
+    </div>
+
+  </div>
+
+  <p class="text-center text-gray-400 mt-8">© 2026 ShopAura</p>
+</footer>
+
+</body>
+</html>
